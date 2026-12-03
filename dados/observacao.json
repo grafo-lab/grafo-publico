@@ -1,0 +1,93 @@
+[
+  {
+    "rede": "instagram",
+    "perfil": "viczuco",
+    "nome": "Victor Zuco",
+    "desde": "2026-12-03",
+    "seguidores": 26709,
+    "auditado_em": "2026-12-03T15:15:29.392711-03:00",
+    "metrica": "views",
+    "videos_30d": 48,
+    "views_mediana": 4000.0,
+    "views_total_30d": 1826243,
+    "views_media": 38047,
+    "engajamento_por_view": 0.0334,
+    "engajamento_por_seguidor": 0.0764,
+    "interacoes_media": 2039,
+    "virais_30d": 17,
+    "crescimento": {
+      "seguidores": 26709,
+      "fotos": 5,
+      "desde": "2026-12-03T06:49:36.434863-03:00"
+    },
+    "escala": {
+      "ganho": 138,
+      "dias": 0.4,
+      "por_dia": 393,
+      "pct_por_semana": 10.35,
+      "aceleracao": "desacelerando"
+    },
+    "serie": [
+      {
+        "data": "2026-12-03T06:49:36.434863-03:00",
+        "seguidores": 26571
+      },
+      {
+        "data": "2026-12-03T07:28:11.999528-03:00",
+        "seguidores": 26592
+      },
+      {
+        "data": "2026-12-03T14:10:46.420066-03:00",
+        "seguidores": 26701
+      },
+      {
+        "data": "2026-12-03T15:09:49.479462-03:00",
+        "seguidores": 26709
+      },
+      {
+        "data": "2026-12-03T15:15:29.454261-03:00",
+        "seguidores": 26709
+      }
+    ],
+    "melhor_video": "https://www.instagram.com/reel/Df7srX9imAd/"
+  },
+  {
+    "rede": "instagram",
+    "perfil": "othiagorodrivera",
+    "nome": "Thiago Rodrivera",
+    "desde": "2026-12-03",
+    "seguidores": 9766,
+    "auditado_em": "2026-12-03T15:12:16.205336-03:00",
+    "metrica": "views",
+    "videos_30d": 36,
+    "views_mediana": 1450.0,
+    "views_total_30d": 70718,
+    "views_media": 1964,
+    "engajamento_por_view": 0.0312,
+    "engajamento_por_seguidor": 0.007,
+    "interacoes_media": 68,
+    "virais_30d": 5,
+    "crescimento": {
+      "seguidores": 9766,
+      "fotos": 2,
+      "desde": "2026-12-03T12:10:31.757567-03:00"
+    },
+    "escala": {
+      "ganho": -1,
+      "dias": 0.1,
+      "por_dia": -8,
+      "pct_por_semana": -0.57
+    },
+    "serie": [
+      {
+        "data": "2026-12-03T12:10:31.757567-03:00",
+        "seguidores": 9767
+      },
+      {
+        "data": "2026-12-03T15:12:16.251692-03:00",
+        "seguidores": 9766
+      }
+    ],
+    "melhor_video": "https://www.instagram.com/reel/DfnQqtEPLx6/"
+  }
+]
