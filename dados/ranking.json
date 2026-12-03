@@ -1,0 +1,1252 @@
+{
+  "gerado_em": "2026-12-08T14:05:57.491733-03:00",
+  "pesos": {
+    "alcance": 0.35,
+    "momento": 0.3,
+    "viral": 0.2,
+    "atividade": 0.15
+  },
+  "grupos": {
+    "globais": [
+      {
+        "chave": "instagram:cristiano",
+        "rede": "instagram",
+        "perfil": "cristiano",
+        "nome": "Cristiano Ronaldo",
+        "grupo": "globais",
+        "pontos": 68.3,
+        "partes": {
+          "alcance": 100,
+          "momento": 50,
+          "viral": 83,
+          "atividade": 11
+        },
+        "mediana": 9238970.0,
+        "metrica": "likes",
+        "videos": 3,
+        "taxa_viral": 0.33,
+        "seguidores": 679535254,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 1,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "youtube:mrbeast",
+        "rede": "youtube",
+        "perfil": "MrBeast",
+        "nome": "MrBeast",
+        "grupo": "globais",
+        "pontos": 66.9,
+        "partes": {
+          "alcance": 100,
+          "momento": 50,
+          "viral": 56,
+          "atividade": 39
+        },
+        "mediana": 47926857.0,
+        "metrica": "views",
+        "videos": 6,
+        "taxa_viral": 0.17,
+        "seguidores": 529000000,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 2,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:charlidamelio",
+        "rede": "tiktok",
+        "perfil": "charlidamelio",
+        "nome": "Charli D'Amelio",
+        "grupo": "globais",
+        "pontos": 62.4,
+        "partes": {
+          "alcance": 69,
+          "momento": 50,
+          "viral": 50,
+          "atividade": 89
+        },
+        "mediana": 5200000.0,
+        "metrica": "views",
+        "videos": 29,
+        "taxa_viral": 0.14,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 3,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:brentrivera",
+        "rede": "tiktok",
+        "perfil": "brentrivera",
+        "nome": "Brent Rivera",
+        "grupo": "globais",
+        "pontos": 58.3,
+        "partes": {
+          "alcance": 56,
+          "momento": 50,
+          "viral": 72,
+          "atividade": 61
+        },
+        "mediana": 2100000.0,
+        "metrica": "views",
+        "videos": 11,
+        "taxa_viral": 0.27,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 4,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:khaby.lame",
+        "rede": "tiktok",
+        "perfil": "khaby.lame",
+        "nome": "Khaby Lame",
+        "grupo": "globais",
+        "pontos": 58.3,
+        "partes": {
+          "alcance": 62,
+          "momento": 50,
+          "viral": 94,
+          "atividade": 17
+        },
+        "mediana": 3200000.0,
+        "metrica": "views",
+        "videos": 3,
+        "taxa_viral": 0.33,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 5,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:kimberly.loaiza",
+        "rede": "tiktok",
+        "perfil": "kimberly.loaiza",
+        "nome": "Kimberly Loaiza",
+        "grupo": "globais",
+        "pontos": 57.5,
+        "partes": {
+          "alcance": 94,
+          "momento": 50,
+          "viral": 11,
+          "atividade": 50
+        },
+        "mediana": 9700000.0,
+        "metrica": "views",
+        "videos": 9,
+        "taxa_viral": 0.0,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 6,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "youtube:ishowspeed",
+        "rede": "youtube",
+        "perfil": "IShowSpeed",
+        "nome": "IShowSpeed",
+        "grupo": "globais",
+        "pontos": 55.1,
+        "partes": {
+          "alcance": 75,
+          "momento": 50,
+          "viral": 28,
+          "atividade": 56
+        },
+        "mediana": 6096138.0,
+        "metrica": "views",
+        "videos": 9,
+        "taxa_viral": 0.0,
+        "seguidores": 63500000,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 7,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:zachking",
+        "rede": "tiktok",
+        "perfil": "zachking",
+        "nome": "Zach King",
+        "grupo": "globais",
+        "pontos": 52.9,
+        "partes": {
+          "alcance": 81,
+          "momento": 50,
+          "viral": 22,
+          "atividade": 33
+        },
+        "mediana": 6500000.0,
+        "metrica": "views",
+        "videos": 6,
+        "taxa_viral": 0.0,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 8,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:dudeperfect",
+        "rede": "tiktok",
+        "perfil": "dudeperfect",
+        "nome": "Dude Perfect",
+        "grupo": "globais",
+        "pontos": 51.8,
+        "partes": {
+          "alcance": 19,
+          "momento": 50,
+          "viral": 89,
+          "atividade": 83
+        },
+        "mediana": 365700.0,
+        "metrica": "views",
+        "videos": 27,
+        "taxa_viral": 0.33,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 9,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:alixearle",
+        "rede": "tiktok",
+        "perfil": "alixearle",
+        "nome": "Alix Earle",
+        "grupo": "globais",
+        "pontos": 51.2,
+        "partes": {
+          "alcance": 38,
+          "momento": 50,
+          "viral": 44,
+          "atividade": 94
+        },
+        "mediana": 1400000.0,
+        "metrica": "views",
+        "videos": 71,
+        "taxa_viral": 0.08,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 10,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:bayashi.tiktok",
+        "rede": "tiktok",
+        "perfil": "bayashi.tiktok",
+        "nome": "Bayashi",
+        "grupo": "globais",
+        "pontos": 50.3,
+        "partes": {
+          "alcance": 50,
+          "momento": 50,
+          "viral": 39,
+          "atividade": 67
+        },
+        "mediana": 2100000.0,
+        "metrica": "views",
+        "videos": 13,
+        "taxa_viral": 0.08,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 11,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:stokestwins",
+        "rede": "tiktok",
+        "perfil": "stokestwins",
+        "nome": "Stokes Twins",
+        "grupo": "globais",
+        "pontos": 50.1,
+        "partes": {
+          "alcance": 31,
+          "momento": 50,
+          "viral": 100,
+          "atividade": 28
+        },
+        "mediana": 1046500.0,
+        "metrica": "views",
+        "videos": 6,
+        "taxa_viral": 0.33,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 12,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:bellapoarch",
+        "rede": "tiktok",
+        "perfil": "bellapoarch",
+        "nome": "Bella Poarch",
+        "grupo": "globais",
+        "pontos": 47.6,
+        "partes": {
+          "alcance": 88,
+          "momento": 50,
+          "viral": 6,
+          "atividade": 6
+        },
+        "mediana": 8000000.0,
+        "metrica": "views",
+        "videos": 2,
+        "taxa_viral": 0.0,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 13,
+        "variacao_7d": null,
+        "situacao": "fora do top",
+        "motivo": "pouco ativo: menos de 3 vídeos verticais no mês"
+      },
+      {
+        "chave": "tiktok:brfootball",
+        "rede": "tiktok",
+        "perfil": "brfootball",
+        "nome": "Bleacher Report Football",
+        "grupo": "globais",
+        "pontos": 45.6,
+        "partes": {
+          "alcance": 0,
+          "momento": 50,
+          "viral": 78,
+          "atividade": 100
+        },
+        "mediana": 15950.0,
+        "metrica": "views",
+        "videos": 80,
+        "taxa_viral": 0.28,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 14,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:therock",
+        "rede": "tiktok",
+        "perfil": "therock",
+        "nome": "Dwayne Johnson",
+        "grupo": "globais",
+        "pontos": 41.2,
+        "partes": {
+          "alcance": 25,
+          "momento": 50,
+          "viral": 33,
+          "atividade": 72
+        },
+        "mediana": 470100.0,
+        "metrica": "views",
+        "videos": 15,
+        "taxa_viral": 0.07,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 15,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:kingbach",
+        "rede": "tiktok",
+        "perfil": "kingbach",
+        "nome": "Kings Bach",
+        "grupo": "globais",
+        "pontos": 41.1,
+        "partes": {
+          "alcance": 6,
+          "momento": 50,
+          "viral": 61,
+          "atividade": 78
+        },
+        "mediana": 204500.0,
+        "metrica": "views",
+        "videos": 17,
+        "taxa_viral": 0.18,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 16,
+        "variacao_7d": null,
+        "situacao": "fora do top",
+        "motivo": "nos 20% de baixo do grupo em 2 retratos seguidos"
+      },
+      {
+        "chave": "tiktok:alanchikinchow",
+        "rede": "tiktok",
+        "perfil": "alanchikinchow",
+        "nome": "Alan Chikin Chow",
+        "grupo": "globais",
+        "pontos": 39.4,
+        "partes": {
+          "alcance": 12,
+          "momento": 50,
+          "viral": 67,
+          "atividade": 44
+        },
+        "mediana": 265550.0,
+        "metrica": "views",
+        "videos": 8,
+        "taxa_viral": 0.25,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 17,
+        "variacao_7d": null,
+        "situacao": "fora do top",
+        "motivo": "nos 20% de baixo do grupo em 2 retratos seguidos"
+      },
+      {
+        "chave": "tiktok:selenagomez",
+        "rede": "tiktok",
+        "perfil": "selenagomez",
+        "nome": "Selena Gomez",
+        "grupo": "globais",
+        "pontos": 37.0,
+        "partes": {
+          "alcance": 44,
+          "momento": 50,
+          "viral": 17,
+          "atividade": 22
+        },
+        "mediana": 2000000.0,
+        "metrica": "views",
+        "videos": 3,
+        "taxa_viral": 0.0,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 18,
+        "variacao_7d": null,
+        "situacao": "fora do top",
+        "motivo": "nos 20% de baixo do grupo em 2 retratos seguidos"
+      },
+      {
+        "chave": "instagram:kyliejenner",
+        "rede": "instagram",
+        "perfil": "kyliejenner",
+        "nome": "Kylie Jenner",
+        "grupo": "globais",
+        "pontos": 15.0,
+        "partes": {
+          "alcance": 0,
+          "momento": 50,
+          "viral": 0,
+          "atividade": 0
+        },
+        "mediana": 1094886.0,
+        "metrica": "likes",
+        "videos": 1,
+        "taxa_viral": 0.0,
+        "seguidores": 379209117,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 19,
+        "variacao_7d": null,
+        "situacao": "fora do top",
+        "motivo": "pouco ativo: menos de 3 vídeos verticais no mês"
+      }
+    ],
+    "brasil": [
+      {
+        "chave": "tiktok:anacastelacantora",
+        "rede": "tiktok",
+        "perfil": "anacastelacantora",
+        "nome": "Ana Castela",
+        "grupo": "brasil",
+        "pontos": 72.5,
+        "partes": {
+          "alcance": 85,
+          "momento": 50,
+          "viral": 68,
+          "atividade": 95
+        },
+        "mediana": 2600000.0,
+        "metrica": "views",
+        "videos": 33,
+        "taxa_viral": 0.12,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 1,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:nathaliavalente",
+        "rede": "tiktok",
+        "perfil": "nathaliavalente",
+        "nome": "Nathalia Valente",
+        "grupo": "brasil",
+        "pontos": 69.1,
+        "partes": {
+          "alcance": 92,
+          "momento": 50,
+          "viral": 58,
+          "atividade": 68
+        },
+        "mediana": 3100000.0,
+        "metrica": "views",
+        "videos": 13,
+        "taxa_viral": 0.08,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 2,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:francinyehlke",
+        "rede": "tiktok",
+        "perfil": "francinyehlke",
+        "nome": "Franciny Ehlke",
+        "grupo": "brasil",
+        "pontos": 67.4,
+        "partes": {
+          "alcance": 100,
+          "momento": 50,
+          "viral": 32,
+          "atividade": 74
+        },
+        "mediana": 4100000.0,
+        "metrica": "views",
+        "videos": 21,
+        "taxa_viral": 0.0,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 3,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:zefelipe",
+        "rede": "tiktok",
+        "perfil": "zefelipe",
+        "nome": "Zé Felipe",
+        "grupo": "brasil",
+        "pontos": 64.6,
+        "partes": {
+          "alcance": 77,
+          "momento": 50,
+          "viral": 74,
+          "atividade": 53
+        },
+        "mediana": 2550000.0,
+        "metrica": "views",
+        "videos": 8,
+        "taxa_viral": 0.12,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 4,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "instagram:virginia",
+        "rede": "instagram",
+        "perfil": "virginia",
+        "nome": "Virgínia Fonseca",
+        "grupo": "brasil",
+        "pontos": 55.5,
+        "partes": {
+          "alcance": 100,
+          "momento": 50,
+          "viral": 16,
+          "atividade": 16
+        },
+        "mediana": 2008537.0,
+        "metrica": "likes",
+        "videos": 3,
+        "taxa_viral": 0.0,
+        "seguidores": 57085638,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 5,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:rayssabuq",
+        "rede": "tiktok",
+        "perfil": "rayssabuq",
+        "nome": "Rayssa Buq",
+        "grupo": "brasil",
+        "pontos": 55.0,
+        "partes": {
+          "alcance": 31,
+          "momento": 50,
+          "viral": 79,
+          "atividade": 89
+        },
+        "mediana": 649800.0,
+        "metrica": "views",
+        "videos": 25,
+        "taxa_viral": 0.16,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 6,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:ludmilla",
+        "rede": "tiktok",
+        "perfil": "ludmilla",
+        "nome": "Ludmilla",
+        "grupo": "brasil",
+        "pontos": 53.8,
+        "partes": {
+          "alcance": 54,
+          "momento": 50,
+          "viral": 53,
+          "atividade": 63
+        },
+        "mediana": 1700000.0,
+        "metrica": "views",
+        "videos": 13,
+        "taxa_viral": 0.08,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 7,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "instagram:nikolasferreiradm",
+        "rede": "instagram",
+        "perfil": "nikolasferreiradm",
+        "nome": "Nikolas Ferreira",
+        "grupo": "brasil",
+        "pontos": 50.4,
+        "partes": {
+          "alcance": 80,
+          "momento": 50,
+          "viral": 5,
+          "atividade": 42
+        },
+        "mediana": 1188227.5,
+        "metrica": "likes",
+        "videos": 8,
+        "taxa_viral": 0.0,
+        "seguidores": 26121348,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 8,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "instagram:ronaldinho",
+        "rede": "instagram",
+        "perfil": "ronaldinho",
+        "nome": "Ronaldinho",
+        "grupo": "brasil",
+        "pontos": 50.3,
+        "partes": {
+          "alcance": 40,
+          "momento": 50,
+          "viral": 63,
+          "atividade": 58
+        },
+        "mediana": 330010.0,
+        "metrica": "likes",
+        "videos": 11,
+        "taxa_viral": 0.09,
+        "seguidores": 81355005,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 9,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:vinijr",
+        "rede": "tiktok",
+        "perfil": "vinijr",
+        "nome": "Vinícius Jr.",
+        "grupo": "brasil",
+        "pontos": 49.5,
+        "partes": {
+          "alcance": 69,
+          "momento": 50,
+          "viral": 47,
+          "atividade": 5
+        },
+        "mediana": 2500000.0,
+        "metrica": "views",
+        "videos": 1,
+        "taxa_viral": 0.0,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 10,
+        "variacao_7d": null,
+        "situacao": "fora do top",
+        "motivo": "pouco ativo: menos de 3 vídeos verticais no mês"
+      },
+      {
+        "chave": "tiktok:felipeneto",
+        "rede": "tiktok",
+        "perfil": "felipeneto",
+        "nome": "Felipe Neto",
+        "grupo": "brasil",
+        "pontos": 47.9,
+        "partes": {
+          "alcance": 0,
+          "momento": 50,
+          "viral": 89,
+          "atividade": 100
+        },
+        "mediana": 19850.0,
+        "metrica": "views",
+        "videos": 80,
+        "taxa_viral": 0.21,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 11,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:gkay",
+        "rede": "tiktok",
+        "perfil": "gkay",
+        "nome": "Gkay",
+        "grupo": "brasil",
+        "pontos": 47.2,
+        "partes": {
+          "alcance": 8,
+          "momento": 50,
+          "viral": 84,
+          "atividade": 84
+        },
+        "mediana": 44550.0,
+        "metrica": "views",
+        "videos": 24,
+        "taxa_viral": 0.17,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 12,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:enaldinho",
+        "rede": "tiktok",
+        "perfil": "enaldinho",
+        "nome": "Enaldinho",
+        "grupo": "brasil",
+        "pontos": 46.5,
+        "partes": {
+          "alcance": 62,
+          "momento": 50,
+          "viral": 26,
+          "atividade": 32
+        },
+        "mediana": 1800000.0,
+        "metrica": "views",
+        "videos": 5,
+        "taxa_viral": 0.0,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 13,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:luccasneto",
+        "rede": "tiktok",
+        "perfil": "luccasneto",
+        "nome": "Luccas Neto",
+        "grupo": "brasil",
+        "pontos": 42.5,
+        "partes": {
+          "alcance": 15,
+          "momento": 50,
+          "viral": 95,
+          "atividade": 21
+        },
+        "mediana": 148200.0,
+        "metrica": "views",
+        "videos": 3,
+        "taxa_viral": 0.33,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 14,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:neymarjr",
+        "rede": "tiktok",
+        "perfil": "neymarjr",
+        "nome": "Neymar",
+        "grupo": "brasil",
+        "pontos": 40.8,
+        "partes": {
+          "alcance": 38,
+          "momento": 50,
+          "viral": 42,
+          "atividade": 26
+        },
+        "mediana": 942950.0,
+        "metrica": "views",
+        "videos": 4,
+        "taxa_viral": 0.0,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 15,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "instagram:whinderssonnunes",
+        "rede": "instagram",
+        "perfil": "whinderssonnunes",
+        "nome": "Whindersson Nunes",
+        "grupo": "brasil",
+        "pontos": 40.5,
+        "partes": {
+          "alcance": 0,
+          "momento": 50,
+          "viral": 100,
+          "atividade": 37
+        },
+        "mediana": 20711.0,
+        "metrica": "likes",
+        "videos": 7,
+        "taxa_viral": 0.43,
+        "seguidores": 53829642,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 16,
+        "variacao_7d": null,
+        "situacao": "no top",
+        "motivo": ""
+      },
+      {
+        "chave": "tiktok:luvadepedreiro",
+        "rede": "tiktok",
+        "perfil": "luvadepedreiro",
+        "nome": "Luva de Pedreiro",
+        "grupo": "brasil",
+        "pontos": 40.1,
+        "partes": {
+          "alcance": 46,
+          "momento": 50,
+          "viral": 37,
+          "atividade": 11
+        },
+        "mediana": 1015700.0,
+        "metrica": "views",
+        "videos": 2,
+        "taxa_viral": 0.0,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 17,
+        "variacao_7d": null,
+        "situacao": "fora do top",
+        "motivo": "pouco ativo: menos de 3 vídeos verticais no mês"
+      },
+      {
+        "chave": "instagram:carlinhos",
+        "rede": "instagram",
+        "perfil": "carlinhos",
+        "nome": "Carlinhos Maia",
+        "grupo": "brasil",
+        "pontos": 36.0,
+        "partes": {
+          "alcance": 60,
+          "momento": 50,
+          "viral": 0,
+          "atividade": 0
+        },
+        "mediana": 658554.0,
+        "metrica": "likes",
+        "videos": 1,
+        "taxa_viral": 0.0,
+        "seguidores": 35706360,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 18,
+        "variacao_7d": null,
+        "situacao": "fora do top",
+        "motivo": "pouco ativo: menos de 3 vídeos verticais no mês"
+      },
+      {
+        "chave": "instagram:tatawerneck",
+        "rede": "instagram",
+        "perfil": "tatawerneck",
+        "nome": "Tatá Werneck",
+        "grupo": "brasil",
+        "pontos": 35.9,
+        "partes": {
+          "alcance": 20,
+          "momento": 50,
+          "viral": 11,
+          "atividade": 79
+        },
+        "mediana": 65829.0,
+        "metrica": "likes",
+        "videos": 23,
+        "taxa_viral": 0.0,
+        "seguidores": 53925884,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 19,
+        "variacao_7d": null,
+        "situacao": "fora do top",
+        "motivo": "nos 20% de baixo do grupo em 2 retratos seguidos"
+      },
+      {
+        "chave": "tiktok:anitta",
+        "rede": "tiktok",
+        "perfil": "anitta",
+        "nome": "Anitta",
+        "grupo": "brasil",
+        "pontos": 34.4,
+        "partes": {
+          "alcance": 23,
+          "momento": 50,
+          "viral": 21,
+          "atividade": 47
+        },
+        "mediana": 202650.0,
+        "metrica": "views",
+        "videos": 8,
+        "taxa_viral": 0.0,
+        "seguidores": null,
+        "ganho_7d_pct": null,
+        "tendencia_mediana": null,
+        "posicao": 20,
+        "variacao_7d": null,
+        "situacao": "fora do top",
+        "motivo": "nos 20% de baixo do grupo em 2 retratos seguidos"
+      }
+    ]
+  },
+  "candidatos": [
+    {
+      "perfil": "paramount",
+      "rede": "tiktok",
+      "citado_por": [
+        "brfootball"
+      ],
+      "vezes": 3,
+      "melhor_nota": 22.38,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 12
+    },
+    {
+      "perfil": "bumble",
+      "rede": "tiktok",
+      "citado_por": [
+        "alixearle"
+      ],
+      "vezes": 2,
+      "melhor_nota": 13.29,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 11
+    },
+    {
+      "perfil": "lyesbouzidi10",
+      "rede": "tiktok",
+      "citado_por": [
+        "brfootball"
+      ],
+      "vezes": 2,
+      "melhor_nota": 17.65,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 11
+    },
+    {
+      "perfil": "culturecams",
+      "rede": "tiktok",
+      "citado_por": [
+        "brfootball"
+      ],
+      "vezes": 2,
+      "melhor_nota": 17.65,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 11
+    },
+    {
+      "perfil": "stand",
+      "rede": "tiktok",
+      "citado_por": [
+        "kingbach"
+      ],
+      "vezes": 2,
+      "melhor_nota": 8.31,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 11
+    },
+    {
+      "perfil": "nastasiaaleze",
+      "rede": "tiktok",
+      "citado_por": [
+        "kingbach"
+      ],
+      "vezes": 2,
+      "melhor_nota": 8.31,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 11
+    },
+    {
+      "perfil": "monako",
+      "rede": "tiktok",
+      "citado_por": [
+        "brentrivera"
+      ],
+      "vezes": 3,
+      "melhor_nota": 3.81,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 10.8
+    },
+    {
+      "perfil": "jake",
+      "rede": "tiktok",
+      "citado_por": [
+        "alixearle"
+      ],
+      "vezes": 2,
+      "melhor_nota": 4.36,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 10.4
+    },
+    {
+      "perfil": "googlegemini",
+      "rede": "tiktok",
+      "citado_por": [
+        "alanchikinchow"
+      ],
+      "vezes": 1,
+      "melhor_nota": 65.9,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 10
+    },
+    {
+      "perfil": "ysl",
+      "rede": "tiktok",
+      "citado_por": [
+        "alixearle"
+      ],
+      "vezes": 1,
+      "melhor_nota": 20.43,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 10
+    },
+    {
+      "perfil": "sephora",
+      "rede": "tiktok",
+      "citado_por": [
+        "alixearle"
+      ],
+      "vezes": 1,
+      "melhor_nota": 20.43,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 10
+    },
+    {
+      "perfil": "loulou",
+      "rede": "tiktok",
+      "citado_por": [
+        "kingbach"
+      ],
+      "vezes": 1,
+      "melhor_nota": 6.36,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 10
+    },
+    {
+      "perfil": "ediribeirof",
+      "rede": "tiktok",
+      "citado_por": [
+        "rayssabuq"
+      ],
+      "vezes": 1,
+      "melhor_nota": 7.08,
+      "grupos": [
+        "brasil"
+      ],
+      "forca": 10
+    },
+    {
+      "perfil": "kevin",
+      "rede": "tiktok",
+      "citado_por": [
+        "therock"
+      ],
+      "vezes": 1,
+      "melhor_nota": 5.74,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 10
+    },
+    {
+      "perfil": "gowish",
+      "rede": "tiktok",
+      "citado_por": [
+        "charlidamelio"
+      ],
+      "vezes": 1,
+      "melhor_nota": 4.88,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 9.9
+    },
+    {
+      "perfil": "kam",
+      "rede": "tiktok",
+      "citado_por": [
+        "brfootball"
+      ],
+      "vezes": 2,
+      "melhor_nota": 2.99,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 9.0
+    },
+    {
+      "perfil": "julinha",
+      "rede": "tiktok",
+      "citado_por": [
+        "anacastelacantora"
+      ],
+      "vezes": 1,
+      "melhor_nota": 3.65,
+      "grupos": [
+        "brasil"
+      ],
+      "forca": 8.7
+    },
+    {
+      "perfil": "paramountplus",
+      "rede": "tiktok",
+      "citado_por": [
+        "brfootball"
+      ],
+      "vezes": 1,
+      "melhor_nota": 3.52,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 8.5
+    },
+    {
+      "perfil": "tyrell",
+      "rede": "tiktok",
+      "citado_por": [
+        "alixearle"
+      ],
+      "vezes": 1,
+      "melhor_nota": 2.79,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 7.8
+    },
+    {
+      "perfil": "walt",
+      "rede": "tiktok",
+      "citado_por": [
+        "zachking"
+      ],
+      "vezes": 1,
+      "melhor_nota": 2.75,
+      "grupos": [
+        "globais"
+      ],
+      "forca": 7.8
+    }
+  ]
+}

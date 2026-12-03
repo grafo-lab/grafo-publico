@@ -1,0 +1,105 @@
+[
+  {
+    "rede": "instagram",
+    "perfil": "viczuco",
+    "nome": "Victor Zuco",
+    "desde": "2026-12-03",
+    "seguidores": 28880,
+    "auditado_em": "2026-12-03T15:15:29.392711-03:00",
+    "metrica": "views",
+    "videos_30d": 48,
+    "views_mediana": 4000.0,
+    "views_total_30d": 1826243,
+    "views_media": 38047,
+    "engajamento_por_view": 0.0334,
+    "engajamento_por_seguidor": 0.0706,
+    "interacoes_media": 2039,
+    "virais_30d": 17,
+    "crescimento": {
+      "seguidores": 28880,
+      "fotos": 6,
+      "desde": "2026-12-03T06:49:36.434863-03:00",
+      "ganho_1d": 2171,
+      "ganho_1d_pct": 8.13
+    },
+    "escala": {
+      "ganho": 2309,
+      "dias": 5.1,
+      "por_dia": 450,
+      "pct_por_semana": 11.85,
+      "aceleracao": "estável"
+    },
+    "serie": [
+      {
+        "data": "2026-12-03T06:49:36.434863-03:00",
+        "seguidores": 26571
+      },
+      {
+        "data": "2026-12-03T07:28:11.999528-03:00",
+        "seguidores": 26592
+      },
+      {
+        "data": "2026-12-03T14:10:46.420066-03:00",
+        "seguidores": 26701
+      },
+      {
+        "data": "2026-12-03T15:09:49.479462-03:00",
+        "seguidores": 26709
+      },
+      {
+        "data": "2026-12-03T15:15:29.454261-03:00",
+        "seguidores": 26709
+      },
+      {
+        "data": "2026-12-08T10:04:13.990638-03:00",
+        "seguidores": 28880
+      }
+    ],
+    "melhor_video": "https://www.instagram.com/reel/Df7srX9imAd/"
+  },
+  {
+    "rede": "instagram",
+    "perfil": "othiagorodrivera",
+    "nome": "Thiago Rodrivera",
+    "desde": "2026-12-03",
+    "seguidores": 9813,
+    "auditado_em": "2026-12-03T15:12:16.205336-03:00",
+    "metrica": "views",
+    "videos_30d": 36,
+    "views_mediana": 1450.0,
+    "views_total_30d": 70718,
+    "views_media": 1964,
+    "engajamento_por_view": 0.0312,
+    "engajamento_por_seguidor": 0.007,
+    "interacoes_media": 68,
+    "virais_30d": 5,
+    "crescimento": {
+      "seguidores": 9813,
+      "fotos": 3,
+      "desde": "2026-12-03T12:10:31.757567-03:00",
+      "ganho_1d": 47,
+      "ganho_1d_pct": 0.48
+    },
+    "escala": {
+      "ganho": 46,
+      "dias": 4.9,
+      "por_dia": 9,
+      "pct_por_semana": 0.67
+    },
+    "serie": [
+      {
+        "data": "2026-12-03T12:10:31.757567-03:00",
+        "seguidores": 9767
+      },
+      {
+        "data": "2026-12-03T15:12:16.251692-03:00",
+        "seguidores": 9766
+      },
+      {
+        "data": "2026-12-08T10:04:15.524399-03:00",
+        "seguidores": 9813
+      }
+    ],
+    "melhor_video": "https://www.instagram.com/reel/DfnQqtEPLx6/"
+  }
+]
